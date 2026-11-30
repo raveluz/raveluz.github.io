@@ -47,6 +47,12 @@ Le [sujet](/pdf/E4.1re.pdf) et son [corrigé](/pdf/Correction.E4.pdf).
 Le [sujet](/pdf/E5.1re.pdf) et son [corrigé](/pdf/Correction.E5.pdf).
 
 
+
+### Exercices donnés l'an dernier pour le devoir surveillé n°6
+
+Le [sujet](/pdf/E6.1re.pdf) et son [corrigé](/pdf/Correction.E6.pdf).
+
+
 <!-- 
 
 
