@@ -53,6 +53,11 @@ Les [exercices d'approfondissement](/pdf/E6.20262027.pdf) ainsi que leur [corrig
 
 Les [exercices proposés](/pdf/E7.2026.2027.pdf) ainsi que leur [corrigé](/pdf/Correction.E7.2026.2027.pdf).
 
+
+### Devoir n°8 : exercices de révisions pour le devoir du 7 décembre 2026.
+
+Les [exercices proposés](/pdf/E8.TG.2026.2027.pdf) ainsi que leur [corrigé]().
+
 <!--
 
 
