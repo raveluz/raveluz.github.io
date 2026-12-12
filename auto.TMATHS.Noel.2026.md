@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Séances de révisions
+title: Vacances de Noël
 mathjax: true
 subtitle: TMATHS
 ---
