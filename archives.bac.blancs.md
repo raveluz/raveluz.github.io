@@ -18,6 +18,9 @@ Quelques conseils avisés pendant vos révisions:
 
 * Le [sujet du jour 2](pdf/bb2.NC.2024.pdf) du bac blanc de 2024 et son [corrigé](pdf/bb2.2024.Corr.pdf).
 
+* Le [sujet du jour 1](pdf/bb1.NC.2025.pdf) du bac blanc de 2025 et son [corrigé](pdf/bb1.2025.Corr.pdf).
+
+* Le [sujet du jour 2](pdf/bb2.NC.2025.pdf) du bac blanc de 2025 et son [corrigé](pdf/bb2.2025.Corr.pdf).
  
 Bon courage à toutes et tous!!! 👊
 
