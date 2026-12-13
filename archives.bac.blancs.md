@@ -14,7 +14,7 @@ Quelques conseils avisés pendant vos révisions:
 * relire la partie cours avant de commencer les séries d'exercices. Par exemple, l'exercice 1 est sur l'espace. Je vous encourage donc à relire le chapitre en question avant d'aborder l'exercice. Cela vous permettra de revoir certaines choses que vous avez sans doute oublier.
 * Alterner les notions et ne pas faire trop de de Maths dans une journée, c'est contre-productif.
   
-* Le [sujet du jour 1](pdf/Correction.Exercice1.paques.pdf) du bac blanc de 2024 et son [corrigé](pdf/
+* Le [sujet du jour 1](pdf/bb1.NC.2024.pdf) du bac blanc de 2024 et son [corrigé](pdf/bb1.Corr.2024.pdf).
 
 * Le [corrigé](pdf/Correction.Exercice2.Paques.TMaths.2026.pdf) de l'exercice 2 sur **les équations différentielles**.
 
