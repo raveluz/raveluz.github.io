@@ -9,6 +9,7 @@ Le [polycopié d'exercices](pdf/Exercices.Autonomie.Noel.Terminale.2026.2027.pdf
 Bonnes révisions.<br>
 Bonnes vacances à toutes et tous!!! :santa:
 
+<!-- 
 
 
 * La [correction](pdf/Correction.exercice1.Noel.Term.2026.2027.pdf) de l'exercice 1 sur les **probabilités discrètes**.
@@ -17,7 +18,6 @@ Bonnes vacances à toutes et tous!!! :santa:
 * La [correction](pdf/Correction.exercice4.Noel.Term.2026.2027.pdf) de l'exercice 4 sur la **géométrie dans l'espace**.
 * La [correction](pdf/Correction.exercice5.Noel.Term.2026.2027.pdf) de l'exercice 5 sur une **étude de fonction exp**.
 
-<!-- 
 
 
 ---
