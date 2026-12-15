@@ -13,6 +13,8 @@ Bonnes vacances à toutes et tous!!! :santa:
 
 * La [correction](pdf/Correction.exercice1.Noel.Term.2026.2027.pdf) de l'exercice 1 sur les probabilités discrètes.
 
+* La [correction](pdf/Correction.exercice2.Noel.Term.2026.2027.pdf) de l'exercice 2 sur les suites numériques.
+
 <!-- 
 
 
