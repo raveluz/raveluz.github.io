@@ -6,7 +6,10 @@ subtitle: TMATHS
 ---
 
 Le [polycopié d'exercices](pdf/Exercices.Autonomie.Noel.Terminale.2026.2027.pdf) d'entraînement alternant les notions vues depuis le début de l'année.
+
 Bonnes révisions.
+
+
 Bonnes vacances à toutes et tous!!! :santa:
 
 
