@@ -16,9 +16,9 @@ Bonnes vacances à toutes et tous!!! :santa:
 
 * La [correction](pdf/Correction.exercice2.Noel.Term.2026.2027.pdf) de l'exercice 2 sur les **suites numériques**.
 
-* Voici le [corrigé](pdf/Correction.exercice3.Noel.Term.2026.2027.pdf) de l'exercice 3 sur les **suites de probabilités**.
+* Le [corrigé](pdf/Correction.exercice3.Noel.Term.2026.2027.pdf) de l'exercice 3 sur les **suites de probabilités**.
 
-* On poursuite avec la [correction](pdf/Correction.exercice4.Noel.Term.2026.2027.pdf) de l'exercice 4 sur la **géométrie dans l'espace**.
+* La [correction](pdf/Correction.exercice4.Noel.Term.2026.2027.pdf) de l'exercice 4 sur la **géométrie dans l'espace**.
 
 <!-- 
 
