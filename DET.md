@@ -61,7 +61,7 @@ Les [exercices proposés](/pdf/E8.TG.2026.2027.pdf) ainsi que leur [corrigé](/p
 
 ### Devoir n°9 : le devoir de l'an dernier sur les limites.
 
-Le [sujet](/pdf/E9Limites.Fonctions.2025.2026.pdf) et son [corrigé](/pdf/).
+Le [sujet](/pdf/E9Limites.Fonctions.2025.2026.pdf) et son [corrigé](/pdf/Correction.E9.2026.2027.pdf).
 
 <!--
 
