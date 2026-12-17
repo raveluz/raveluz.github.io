@@ -58,6 +58,11 @@ Les [exercices proposés](/pdf/E7.2026.2027.pdf) ainsi que leur [corrigé](/pdf/
 
 Les [exercices proposés](/pdf/E8.TG.2026.2027.pdf) ainsi que leur [corrigé](/pdf/Correction.E8.TG.2026.2027.pdf).
 
+
+### Devoir n°9 : exercices de révisions donnés en devoir l'an dernier.
+
+Les [exercices proposés](/pdf/E9Limites.Fonctions.2025.2026.pdf) ainsi que leur [corrigé](/pdf/Correction.E8.TG.2026.2027.pdf).
+
 <!--
 
 
